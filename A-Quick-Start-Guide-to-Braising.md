@@ -29,7 +29,7 @@ and to find a Component do:
 and for multiple instances of the component:  
 `GameObject.GetComponents(component class type);`  
 
-When creating an instance of a component we need to pass the component its parent GameObject, so when were instantiating a component, we do it like this:  
+When creating an instance of a component we need to pass the component its parent GameObject, so when we're instantiating a component, we do it like this:  
 `MyComponent component = new MyComponent(GameObject, any other arguments the component needs);`
 
 ## Rendering
@@ -39,7 +39,7 @@ Either by giving it a already loaded sprite:
 `Renderer render = new Renderer(GameObject, sprite);`  
 Or by giving it the path to a sprite that it should load:  
 `Renderer render = new Renderer(GameObject, sprite path);`  
-And ofcourse, to add the renderer to our GameObject, we simply do:  
+And of course, to add the renderer to our GameObject, we simply do:  
 `GameObject.AddComponent(render);`  
 
 ## Collision
