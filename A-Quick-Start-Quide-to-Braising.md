@@ -11,12 +11,12 @@ or for multiple instances:
 
 
 Each GameObject has a name, a Tag, a list of components, and a Transform.
-To move a GameObject, you simply need to change it's Transform.
+To move a GameObject, you simply need to change its Transform.
 To change the position, do:
 `GameObject.transform.position = desired position;`
-to change it's rotation do:
+to change its rotation do:
 `GameObject.transform.rotation = desired Z axis rotation;`
-and to change it's scale do:
+and to change its scale do:
 `GameObject.transform.scale = a multiple of the size (for example 2 would be 2x the size of the sprite);`
 
 To add a Component to a GameObject, do:
@@ -26,7 +26,7 @@ and to find a Component do:
 and for multiple instances of the component:
 `GameObject.GetComponents(component class type);`
 
-When creating an instance of a component we need to pass the component it's parent GameObject, so when were instantiating a component, we do it like this:
+When creating an instance of a component we need to pass the component its parent GameObject, so when were instantiating a component, we do it like this:
 `MyComponent component = new MyComponent(GameObject, any other arguments the component needs);`
 
 If we want the GameObject to be rendered in the scene, we need to give it a renderer, we can either give it a regular Renderer, or for simpler objects we can use BasicRenderer instead.
@@ -48,5 +48,5 @@ All Colliders are derived from the Collider class, meaning we can pass any colli
 
 There's also a simple CharacterController component, to create it we do:
 `CharacterController controller = new CharacterController(GameObject);`
-Unlike working with base GameObjects, a CharacterController moves the GameObject on it's own, based on the Velocity variable, and stops whenever it touches another collider, thus if we wanna move the GameObject, we can simply do:
+Unlike working with base GameObjects, a CharacterController moves the GameObject on its own, based on the Velocity variable, and stops whenever it touches another collider, thus if we wanna move the GameObject, we can simply do:
 `CharacterController.velocity = direction of motion`
