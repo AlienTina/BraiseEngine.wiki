@@ -26,7 +26,7 @@ and to find a Component do:
 and for multiple instances of the component:
 `GameObject.GetComponents(component class type);`
 
-When creating an instance of a component we need to pass it it's parent GameObject, so when were instantiating a component, we do it like this:
+When creating an instance of a component we need to pass the component it's parent GameObject, so when were instantiating a component, we do it like this:
 `MyComponent component = new MyComponent(GameObject, any other arguments the component needs);`
 
 If we want the GameObject to be rendered in the scene, we need to give it a renderer, we can either give it a regular Renderer, or for simpler objects we can use BasicRenderer instead.
