@@ -14,7 +14,7 @@ or for multiple instances:
 ## GameObjects
 Each GameObject has a name, a Tag, a list of components, and a Transform.
 To move a GameObject, you simply need to change its Transform.
-To change the position, do:
+To change the position do:
 `GameObject.transform.position = desired position;`
 to change its rotation do:
 `GameObject.transform.rotation = desired Z axis rotation;`
@@ -22,7 +22,7 @@ and to change its scale do:
 `GameObject.transform.scale = a multiple of the size (for example 2 would be 2x the size of the sprite);`
 
 ## Components
-To add a Component to a GameObject, do:
+To add a Component to a GameObject do:
 `GameObject.AddComponent(component object);`
 and to find a Component do:
 `GameObject.GetComponent(component class type);`
