@@ -5,5 +5,5 @@ Welcome to the BraiseEngine wiki!
 * [Scenes](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#scenes)
 * [GameObjects](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#gameobjects)
 * [Components](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#components)
-* [Rendering](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#Rendering)
+* [Rendering](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#rendering)
 * [Collision](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#collision)
