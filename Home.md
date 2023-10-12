@@ -9,5 +9,5 @@ Welcome to the BraiseEngine wiki!
 * [Collision](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#collision)
 
 ## Documentation:
-[Components](https://github.com/AlienTina/BraiseEngine/wiki/Components)
-[GameObjects](https://github.com/AlienTina/BraiseEngine/wiki/GameObjects)
+[Components](https://github.com/AlienTina/BraiseEngine/wiki/Components)  
+[GameObjects](https://github.com/AlienTina/BraiseEngine/wiki/GameObjects)  
