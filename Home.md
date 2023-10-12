@@ -1,6 +1,6 @@
 Welcome to the BraiseEngine wiki!
 
-[Quick Start](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising)
+## [Quick Start](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising)
 * [Main Class](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#main-class)
 * [Scenes](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#scenes)
 * [GameObjects](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#gameobjects)
