@@ -8,4 +8,6 @@ Welcome to the BraiseEngine wiki!
 * [Rendering](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#rendering)
 * [Collision](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#collision)
 
+## Documentation:
 [Components](https://github.com/AlienTina/BraiseEngine/wiki/Components)
+[GameObjects](https://github.com/AlienTina/BraiseEngine/wiki/GameObjects)
