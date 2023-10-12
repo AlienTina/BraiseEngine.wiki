@@ -7,3 +7,5 @@ Welcome to the BraiseEngine wiki!
 * [Components](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#components)
 * [Rendering](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#rendering)
 * [Collision](https://github.com/AlienTina/BraiseEngine/wiki/A-Quick-Start-Guide-to-Braising#collision)
+
+[Components](https://github.com/AlienTina/BraiseEngine/wiki/Components)
