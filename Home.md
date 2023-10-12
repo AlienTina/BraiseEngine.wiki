@@ -12,3 +12,4 @@ Welcome to the BraiseEngine wiki!
 [Components](https://github.com/AlienTina/BraiseEngine/wiki/Components)  
 [GameObjects](https://github.com/AlienTina/BraiseEngine/wiki/GameObjects)  
 [Scenes](https://github.com/AlienTina/BraiseEngine/wiki/Scenes)  
+[Core](https://github.com/AlienTina/BraiseEngine/wiki/Core)
