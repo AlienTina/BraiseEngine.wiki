@@ -1,6 +1,7 @@
 ## Creation:  
 `Component component = new Component(parent);`
 
+### Usage:
 
 * `Component.Active`(bool): Component's update and draw functions are sometimes made to stop when this variable isn't true.
 
