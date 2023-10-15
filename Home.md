@@ -14,3 +14,4 @@ Welcome to the BraiseEngine wiki!
 * [Scenes](https://github.com/AlienTina/BraiseEngine/wiki/Scenes)  
 * [Core](https://github.com/AlienTina/BraiseEngine/wiki/Core)
 * [UI-Elements](https://github.com/AlienTina/BraiseEngine/wiki/UI-Elements)
+* [SceneManager](https://github.com/AlienTina/BraiseEngine/wiki/SceneManager)
