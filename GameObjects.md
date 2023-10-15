@@ -10,7 +10,11 @@
 
 * `GameObject.transform`(Transform): The transform component of the GameObject (GameObjects get given a Transform Component seperate of the components list)
 
-* `GameObject.Active`(bool): If false, GameObjects stops being updated and rendered.
+* `GameObject.Active`(bool): If false, GameObjects stops being updated and rendered.  
+
+* `GameObject.children`(List<GameObject>): A list of all the object's children. Children move together with the parent.
+
+* `GameObject.parent`(Transform): The object's parent.
 
 * `GameObject.AddComponent(Component)`(function): Used to add a component onto GameObjects.
 
