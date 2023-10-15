@@ -8,6 +8,10 @@
 
 * `Scene.Name`(string): Currently unused. Will be used when switching between scenes.  
 
+* `Scene.map`(TileMap): Scene's tilemap.
+
+* `Scene.InitializeMap()`(function): Updates the scene based on it's tilemap. Used when loading a new Tilemap.
+
 * `Scene.FindGameObject(string name)`(GameObject): Used to find a GameObject within a scene of a certain name.
 
 * `Scene.FindGameObjects(string name)`(List<GameObject>): Used to find multiple GameObjects within a scene of a certain name.
